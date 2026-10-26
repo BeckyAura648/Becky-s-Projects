@@ -1,0 +1,1 @@
+Sprites made for a Fire Emblem ROM Hack developed on FEBuilder (Hex & Assembly), with the objective of developing skills related to character design, color theory, and understanding Assembly on a more simple and forward way. 
